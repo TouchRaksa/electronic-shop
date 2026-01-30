@@ -8,8 +8,8 @@ function Login() {
 
   // Hardcoded admin credentials
   const adminUser = {
-    phone: "0123456789",
-    password: "fgsgerhdtt"
+    phone: "0963100303",
+    password: "@RAksa09092005$"
   };
 
   // Check if admin is already logged in
